@@ -3,7 +3,8 @@ FROM node:24-alpine AS deps
 WORKDIR /app
 COPY package.json package-lock.json* ./
 # RUN if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
-RUN if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+#RUN if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+RUN npm install --no-audit --no-fund
 
 FROM node:24-alpine AS build
 WORKDIR /app
