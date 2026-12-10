@@ -94,7 +94,11 @@ pipeline {
             try {
               for (img in IMAGES) {
                 def ref = "ghcr.io/${env.GHCR_OWNER}/home-iot/${img.name}"
-                sh "docker push ${ref}:${env.TAG} && docker push ${ref}:latest"
+                retry(3) {
+                  sh "docker push ${ref}:${env.TAG} && docker push ${ref}:latest"
+                }
+                // GHCR 연속 푸시 시 Rate Limit 및 권한 동기화 지연 방지용 5초 대기
+                sleep time: 30, unit: 'SECONDS'
               }
             } finally {
               sh 'docker logout ghcr.io || true'
