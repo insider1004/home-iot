@@ -1,7 +1,6 @@
 # 백엔드 서비스 공용 Dockerfile (빌드 컨텍스트: 저장소 루트)
 #   docker build -f services/Dockerfile --build-arg SERVICE=auth-service -t homeiot/auth-service .
-#FROM node:22-alpine
-FROM node:24-alpine3.24
+FROM node:22-alpine
 ARG SERVICE
 RUN test -n "$SERVICE" || (echo "--build-arg SERVICE=<서비스 폴더명> 필요" && false)
 WORKDIR /app
