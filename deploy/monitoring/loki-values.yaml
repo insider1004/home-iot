@@ -29,7 +29,7 @@ singleBinary:
     storageClass: local-path
     size: 10Gi
 
-minio: { enabled: false }
+#minio: { enabled: false }
 gateway: { enabled: false }               # Grafana · Alloy 가 loki:3100 으로 바로 접속
 backend: { replicas: 0 }
 read: { replicas: 0 }
