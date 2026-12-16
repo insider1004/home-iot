@@ -15,22 +15,22 @@ resources:
 images:
   - name: homeiot/auth-service
     newName: ghcr.io/insider1004/home-iot/auth-service
-    newTag: sha-87d7770
+    newTag: sha-2347904
   - name: homeiot/device-service
     newName: ghcr.io/insider1004/home-iot/device-service
-    newTag: sha-87d7770
+    newTag: sha-2347904
   - name: homeiot/control-service
     newName: ghcr.io/insider1004/home-iot/control-service
-    newTag: sha-87d7770
+    newTag: sha-2347904
   - name: homeiot/telemetry-service
     newName: ghcr.io/insider1004/home-iot/telemetry-service
-    newTag: sha-87d7770
+    newTag: sha-2347904
   - name: homeiot/simulator
     newName: ghcr.io/insider1004/home-iot/simulator
-    newTag: sha-87d7770
+    newTag: sha-2347904
   - name: homeiot/web
     newName: ghcr.io/insider1004/home-iot/web
-    newTag: sha-87d7770
+    newTag: sha-2347904
   - name: homeiot/web-nginx
     newName: ghcr.io/insider1004/home-iot/web-nginx
-    newTag: sha-87d7770
+    newTag: sha-2347904
