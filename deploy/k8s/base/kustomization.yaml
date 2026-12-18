@@ -3,11 +3,8 @@ kind: Kustomization
 namespace: homeiot
 resources:
   - namespace.yaml
-  - configmap.yaml
   - mosquitto.yaml
-  - services.yaml
   - web.yaml
   - gateway.yaml
   - gateway-security.yaml
   - networkpolicy.yaml
-  - networkpolicy-monitoring.yaml
