@@ -27,7 +27,7 @@ prometheus:
       - job_name: homeiot-pods
         kubernetes_sd_configs:
           - role: pod
-            namespaces: { names: [homeiot] }
+            namespaces: { names: [homeiot, iot-service] }
         relabel_configs:
           - source_labels: [__meta_kubernetes_pod_annotation_prometheus_io_scrape]
             action: keep
